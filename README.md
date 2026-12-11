@@ -1,6 +1,8 @@
 # cross-browser-grid
 
 [![CI](https://github.com/LSaiko/cross-browser-grid/actions/workflows/test.yml/badge.svg)](https://github.com/LSaiko/cross-browser-grid/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/github/license/LSaiko/cross-browser-grid)](LICENSE)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 
 Runs one pytest suite against Chrome, Firefox **and** Edge through a Selenium Grid
 started with Docker Compose. Target app: https://www.saucedemo.com.
@@ -126,6 +128,12 @@ split, not a per-browser one.
 * `pytest` → 9 passed / 1 failed (finding #1) → fixed → 10 passed, 3 further
   full runs green (28 s, 39 s, 59 s serial; 17 s with `-n 4`).
 * Edge node added → `BROWSERS=edge pytest` 5 passed (17 s) → 15 passed in 35 s with `-n 6`.
+
+## Documentation
+
+- [overview_architecture.md](overview_architecture.md): high / medium / low level overview (purpose and CI flow, module map and fixture flow, file-level notes)
+- [CLAUDE.md](CLAUDE.md): commands, layout and conventions for AI assistants and contributors
+- [Changelog.md](Changelog.md): notable changes
 
 ## License
 
